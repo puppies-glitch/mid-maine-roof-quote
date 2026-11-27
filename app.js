@@ -187,7 +187,7 @@
     if (tracer.closed) { try { tracer.compute(tracer.pitch); } catch (e) {} }
     onTrace({ points: tracer.points, closed: tracer.closed, sides: [], area: 0, gables: state.traceGables });
     $('#trUndo').onclick = function () { if (tracer.auto) tracer.clear(false); else tracer.undo(); };
-    $('#trClear').onclick = function () { tracer.clear(true); setStatus('Tracing by hand: tap each corner of the roof edge, then tap the first corner again.'); };
+    $('#trClear').onclick = function () { tracer.clear(false); $('#err').textContent = ''; setStatus('<b>Tap your house on the picture</b> and its outline loads. To trace by hand instead, tap each corner of the roof edge and finish on the first corner.'); };
     $('#trStraight').onclick = function () { tracer.straighten(); };
     $('#trClose').onclick = function () { if (!tracer.close()) toast('Tap at least three corners first.'); };
     $('#findBtn').onclick = function () {
@@ -198,15 +198,15 @@
       tracer.geocode(q + (/maine|\bme\b/i.test(q) ? '' : ', Maine')).then(function (r) {
           tracer.clear();
           var h = $('#imgSrc'); if (h) h.textContent = (r.imagery && r.imagery !== 'Esri' ? 'Maine state aerial photos, ' + r.imagery.replace('Maine ', '') + '. ' : 'Worldwide imagery (no state photos here). ');
-          if (r.source === 'e911' && !r.exact) { $('#err').textContent = 'There is no ' + r.asked + ' in the 911 records for that town. The nearest numbers are ' + r.nearest.join(' and ') + '; the pin is on ' + r.label + '. If that is not your house, tap the right one on the map.'; }
-          else if (r.source !== 'e911') { $('#err').textContent = 'That address is not in the 911 records, so this is a guess along the road. Tap your house on the map and its outline will load.'; }
-          if (r.source === 'e911' && r.exact) {
-            setStatus('Found ' + r.label + ' in the 911 records. Loading the roof outline…');
-            tracer.footprintAt(r.lat, r.lon).then(function (ring) {
-              if (ring) { tracer.setOutline(ring); announceAuto(); }
-              else setStatus('<b>Found the house, but no outline is on record for it.</b> Tap each corner of the roof to trace it, or tap the house to try again.');
-            });
-          }
+          var where = r.source === 'e911' && r.exact ? 'Found ' + r.label + ' in the 911 records.'
+            : r.source === 'e911' ? 'There is no ' + r.asked + ' in the 911 records for that town; the nearest numbers are ' + r.nearest.join(' and ') + '. Using ' + r.label + '.'
+            : 'That address is not in the 911 records, so the spot is a guess along the road.';
+          if (r.source !== 'e911' || !r.exact) $('#err').textContent = where + ' If the outlined house is not yours, press Start over and tap the right one.';
+          setStatus(where + ' Loading the roof outline…');
+          tracer.footprintAt(r.lat, r.lon).then(function (ring) {
+            if (ring) { tracer.setOutline(ring); announceAuto(); }
+            else setStatus('<b>' + where + ' No building outline is on record at that spot.</b> Tap the house on the picture to try there, or tap each corner of the roof.');
+          });
         })
         .catch(function (e) {
           if (/fetch|network/i.test(e.message)) { netOK = false; if (window.MMM_DEMO_TILES) { state.sample = true; save(); render(); } $('#err').textContent = 'Address search is blocked here, so the sample block is shown. On the website, any Maine address works.'; }
@@ -258,7 +258,7 @@
     var err = $('#err'); if (err) err.textContent = '';
     var name = stepName();
     if (name === 'how' && !state.mode) { toast('Pick one of the three ways.'); return false; }
-    if (name === 'trace') { if (!state.traceClosed || state.tracePoints.length < 3) { err.textContent = 'Find the house first, or tap it on the picture so its outline loads.'; return false; } }
+    if (name === 'trace') { if (!state.traceClosed || state.tracePoints.length < 3) { err.textContent = 'No roof outline yet. Type the address and press Find it, or tap the house on the picture.'; return false; } }
     if (name === 'shape' && !state.shape) { toast('Pick the roof shape that looks closest.'); return false; }
     if (name === 'size') {
       var L = Number(state.length), W = Number(state.width), msg = '';
