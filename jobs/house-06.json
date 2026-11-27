@@ -1,0 +1,42 @@
+{
+ "name": "Addition 16x24 shed roof against the house wall, 3/12, 12 in overhang, 1 pipe, no underlayment",
+ "source": "check/independent.py (from-scratch Python, 2026-11-27)",
+ "tolerancePct": 0.5,
+ "answers": {
+  "shape": "shed",
+  "highSide": "wall",
+  "length": 24,
+  "width": 16,
+  "pitch": 3,
+  "overhangIn": 12,
+  "pipes": 1,
+  "underlayment": false,
+  "miles": 0
+ },
+ "expected": {
+  "area": 482.4,
+  "ridge": 0,
+  "eave": 26.0,
+  "rake": 37.11,
+  "valley": 0,
+  "hip": 0,
+  "panels": 10,
+  "panelsLF": 185.8,
+  "longestPanelIn": 223,
+  "ridgePieces": 0,
+  "ridgeVentRolls": 0,
+  "lowerClosures": 9,
+  "dripPieces": 3,
+  "rakePieces": 4,
+  "valleyPieces": 0,
+  "endwallPieces": 3,
+  "transitionPieces": 0,
+  "screwBags": 2,
+  "underRolls": 0,
+  "upperClosures": 9,
+  "foamRolls": 0,
+  "materials": 927.73,
+  "tax": 51.02,
+  "total": 978.75
+ }
+}

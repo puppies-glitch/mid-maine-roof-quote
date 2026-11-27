@@ -1,0 +1,42 @@
+{
+ "name": "Garage 24x32, 6/12, 6 in overhang, over shingles, no vent, no pipes",
+ "source": "check/independent.py (from-scratch Python, 2026-11-27)",
+ "tolerancePct": 0.5,
+ "answers": {
+  "shape": "gable",
+  "length": 32,
+  "width": 24,
+  "pitch": 6,
+  "overhangIn": 6,
+  "pipes": 0,
+  "ridgeVent": false,
+  "overShingles": true,
+  "miles": 0
+ },
+ "expected": {
+  "area": 922.4,
+  "ridge": 33.0,
+  "eave": 66.0,
+  "rake": 55.9,
+  "valley": 0,
+  "hip": 0,
+  "panels": 23,
+  "panelsLF": 322.0,
+  "longestPanelIn": 168,
+  "ridgePieces": 4,
+  "ridgeVentRolls": 0,
+  "lowerClosures": 22,
+  "dripPieces": 7,
+  "rakePieces": 6,
+  "valleyPieces": 0,
+  "endwallPieces": 0,
+  "transitionPieces": 0,
+  "screwBags": 5,
+  "underRolls": 2,
+  "upperClosures": 22,
+  "foamRolls": 0,
+  "materials": 1980.9,
+  "tax": 108.95,
+  "total": 2089.85
+ }
+}

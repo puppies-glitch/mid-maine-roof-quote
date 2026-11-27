@@ -1,0 +1,17 @@
+{
+  "_how": [
+    "Copy this file to jobs/<customer-or-town>-<year>.json for each past order where you know the house.",
+    "answers: what the customer would type into the page. shape is gable, lshape, hip or shed; sizes in feet; pitch is the rise per 12.",
+    "expected: what the invoice actually shows. Leave anything you do not know as null. tolerancePct is how far off is still a pass.",
+    "Then run: node validate.js"
+  ],
+  "name": "Smith, Corinna (June 2026)",
+  "source": "invoice #1234",
+  "asOf": "2026-06-10",
+  "tolerancePct": 10,
+  "answers": { "shape": "gable", "length": 40, "width": 28, "wingLength": 0, "wingWidth": 0, "pitch": 8, "overhangIn": 12, "measuredBy": "tape",
+               "pipes": 2, "chimneys": 0, "skylights": 0, "dormersGable": 0, "dormersShed": 0, "doors": 0,
+               "ridgeVent": true, "underlayment": true, "overShingles": false, "panel": "painted", "color": "Black", "screws": "std", "miles": 0 },
+  "expected": { "panels": null, "panelsLF": null, "longestPanelIn": null, "ridgePieces": null, "ridgeVentRolls": null, "dripPieces": null, "rakePieces": null,
+                "valleyPieces": null, "screwBags": null, "underRolls": null, "materials": null, "total": null }
+}

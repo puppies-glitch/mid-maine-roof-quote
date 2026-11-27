@@ -1,0 +1,41 @@
+{
+ "name": "Cape 28x36, 12/12, 12 in, 2 gable dormers, 80 mi",
+ "source": "check/independent.py (from-scratch Python, 2026-11-27)",
+ "tolerancePct": 0.5,
+ "answers": {
+  "shape": "gable",
+  "length": 36,
+  "width": 28,
+  "pitch": 12,
+  "overhangIn": 12,
+  "pipes": 2,
+  "dormersGable": 2,
+  "miles": 80
+ },
+ "expected": {
+  "area": 1748.0,
+  "ridge": 54.0,
+  "eave": 108.0,
+  "rake": 101.82,
+  "valley": 49.78,
+  "hip": 0,
+  "panels": 40,
+  "panelsLF": 646.0,
+  "longestPanelIn": 255,
+  "ridgePieces": 6,
+  "ridgeVentRolls": 12,
+  "lowerClosures": 36,
+  "dripPieces": 11,
+  "rakePieces": 11,
+  "valleyPieces": 5,
+  "endwallPieces": 2,
+  "transitionPieces": 0,
+  "screwBags": 9,
+  "underRolls": 3,
+  "upperClosures": 4,
+  "foamRolls": 5,
+  "materials": 3765.7,
+  "tax": 207.11,
+  "total": 4272.81
+ }
+}

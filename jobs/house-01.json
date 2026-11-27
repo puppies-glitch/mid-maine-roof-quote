@@ -1,0 +1,42 @@
+{
+ "name": "Cape 26x40, 12/12, 12 in overhang, 2 pipes, 1 chimney, 1 doorway, 20 mi",
+ "source": "check/independent.py (from-scratch Python, 2026-11-27)",
+ "tolerancePct": 0.5,
+ "answers": {
+  "shape": "gable",
+  "length": 40,
+  "width": 26,
+  "pitch": 12,
+  "overhangIn": 12,
+  "pipes": 2,
+  "chimneys": 1,
+  "doors": 1,
+  "miles": 20
+ },
+ "expected": {
+  "area": 1663.1,
+  "ridge": 42.0,
+  "eave": 84.0,
+  "rake": 79.2,
+  "valley": 0,
+  "hip": 0,
+  "panels": 29,
+  "panelsLF": 575.2,
+  "longestPanelIn": 238,
+  "ridgePieces": 5,
+  "ridgeVentRolls": 10,
+  "lowerClosures": 28,
+  "dripPieces": 9,
+  "rakePieces": 8,
+  "valleyPieces": 0,
+  "endwallPieces": 0,
+  "transitionPieces": 0,
+  "screwBags": 8,
+  "underRolls": 2,
+  "upperClosures": 0,
+  "foamRolls": 0,
+  "materials": 2998.42,
+  "tax": 164.91,
+  "total": 3213.34
+ }
+}

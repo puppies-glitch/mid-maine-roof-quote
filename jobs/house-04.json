@@ -1,0 +1,40 @@
+{
+ "name": "Hip roof 30x44, 6/12, 18 in overhang",
+ "source": "check/independent.py (from-scratch Python, 2026-11-27)",
+ "tolerancePct": 0.5,
+ "answers": {
+  "shape": "hip",
+  "length": 44,
+  "width": 30,
+  "pitch": 6,
+  "overhangIn": 18,
+  "pipes": 2,
+  "miles": 0
+ },
+ "expected": {
+  "area": 1734.1,
+  "ridge": 14,
+  "eave": 160.0,
+  "rake": 0,
+  "valley": 0,
+  "hip": 99.0,
+  "panels": 36,
+  "panelsLF": 666.0,
+  "longestPanelIn": 222,
+  "ridgePieces": 12,
+  "ridgeVentRolls": 4,
+  "lowerClosures": 54,
+  "dripPieces": 16,
+  "rakePieces": 0,
+  "valleyPieces": 0,
+  "endwallPieces": 0,
+  "transitionPieces": 0,
+  "screwBags": 10,
+  "underRolls": 3,
+  "upperClosures": 0,
+  "foamRolls": 10,
+  "materials": 3643.0,
+  "tax": 200.37,
+  "total": 3843.37
+ }
+}

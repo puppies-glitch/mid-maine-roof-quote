@@ -1,0 +1,17 @@
+{
+  "name": "Worked example: 40 x 28 gable, 6/12, 3 deck sheets (hand-figured, not a real invoice)",
+  "asOf": "2026-11-25",
+  "tolerancePct": 5,
+  "engineInput": {
+    "mode": "sections",
+    "sections": [{ "name": "Main", "shape": "gable", "length": 40, "width": 28, "pitch": 6, "eaveOverhangIn": 12, "rakeOverhangIn": 12, "joins": 0, "dormersGable": 0, "dormersShed": 0 }],
+    "extraRuns": {}, "directRuns": {},
+    "pipeBoots": 2, "snowGuards": 0, "chimneys": 0, "skylights": 0,
+    "overExisting": false, "deckUnknown": true, "deckSheets": 2, "rotAllowancePct": 50, "deckSheetPrice": 45,
+    "system": "exposed", "gaugeLabel": "29 ga", "coverageIn": 36, "wastePct": 5, "lengthIncrementIn": 12, "maxPanelFt": 40, "screwsPerSquare": 80, "clipSpacingIn": 24, "iceWater": true,
+    "deliveryFee": 150, "taxPct": 5.5, "contingencyPct": 10,
+    "screwsPerBag": 250, "butylRollFt": 45, "underlaymentRollSqFt": 1000, "underlaymentLapPct": 10, "iceWaterRollSqFt": 200, "priceAsOf": "2026-11-25",
+    "prices": { "panelPerLF": 3.5, "ridgePiece": 36, "eavePiece": 22, "rakePiece": 26, "valleyPiece": 34, "closure": 2.9, "underlaymentRoll": 110, "iceWaterRoll": 95, "screwBag": 27, "stitchBag": 24, "butylRoll": 11, "sealantTube": 9, "pipeBoot": 24, "touchUp": 18 }
+  },
+  "expected": { "area": 1409, "panels": 30, "panelsLF": 510, "ridge": 5, "eave": 9, "rake": 7, "closureIn": 28, "closureOut": 28, "underlayment": 2, "iceWater": 3, "screws": 5, "deck": 3, "materials": 3430.40, "tax": 188.67, "total": 4146 }
+}

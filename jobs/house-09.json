@@ -1,0 +1,40 @@
+{
+ "name": "Big barn 40x80, 6/12, 12 in: 24 ft slopes need two panels each",
+ "source": "check/independent.py (from-scratch Python, 2026-11-27)",
+ "tolerancePct": 0.5,
+ "answers": {
+  "shape": "gable",
+  "length": 80,
+  "width": 40,
+  "pitch": 6,
+  "overhangIn": 12,
+  "pipes": 2,
+  "miles": 0
+ },
+ "expected": {
+  "area": 3850.5,
+  "ridge": 82.0,
+  "eave": 164.0,
+  "rake": 93.91,
+  "valley": 0,
+  "hip": 0,
+  "panels": 116,
+  "panelsLF": 1421.0,
+  "longestPanelIn": 147,
+  "ridgePieces": 9,
+  "ridgeVentRolls": 18,
+  "lowerClosures": 55,
+  "dripPieces": 17,
+  "rakePieces": 10,
+  "valleyPieces": 0,
+  "endwallPieces": 0,
+  "transitionPieces": 0,
+  "screwBags": 17,
+  "underRolls": 5,
+  "upperClosures": 0,
+  "foamRolls": 0,
+  "materials": 6711.2,
+  "tax": 369.12,
+  "total": 7080.32
+ }
+}

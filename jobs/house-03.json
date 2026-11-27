@@ -1,0 +1,42 @@
+{
+ "name": "Colonial 28x40 with 24x24 garage wing, 8/12, 12 in, 45 mi",
+ "source": "check/independent.py (from-scratch Python, 2026-11-27)",
+ "tolerancePct": 0.5,
+ "answers": {
+  "shape": "lshape",
+  "length": 40,
+  "width": 28,
+  "wingLength": 24,
+  "wingWidth": 24,
+  "pitch": 8,
+  "overhangIn": 12,
+  "pipes": 2,
+  "miles": 45
+ },
+ "expected": {
+  "area": 2295.5,
+  "ridge": 79.0,
+  "eave": 134.0,
+  "rake": 103.36,
+  "valley": 40.65,
+  "hip": 0,
+  "panels": 48,
+  "panelsLF": 824.5,
+  "longestPanelIn": 217,
+  "ridgePieces": 8,
+  "ridgeVentRolls": 16,
+  "lowerClosures": 45,
+  "dripPieces": 14,
+  "rakePieces": 11,
+  "valleyPieces": 5,
+  "endwallPieces": 0,
+  "transitionPieces": 0,
+  "screwBags": 12,
+  "underRolls": 3,
+  "upperClosures": 0,
+  "foamRolls": 5,
+  "materials": 4552.27,
+  "tax": 250.38,
+  "total": 4946.65
+ }
+}

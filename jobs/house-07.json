@@ -1,0 +1,40 @@
+{
+ "name": "Gambrel barn 30x40, steep 24/12 lower and 6/12 upper, 12 in overhang, no pipes",
+ "source": "check/independent.py (from-scratch Python, 2026-11-27)",
+ "tolerancePct": 0.5,
+ "answers": {
+  "shape": "gambrel",
+  "length": 40,
+  "width": 30,
+  "pitch": 12,
+  "overhangIn": 12,
+  "pipes": 0,
+  "miles": 0
+ },
+ "expected": {
+  "area": 2300.9,
+  "ridge": 42.0,
+  "eave": 84.0,
+  "rake": 109.57,
+  "valley": 0,
+  "hip": 0,
+  "panels": 58,
+  "panelsLF": 808.2,
+  "longestPanelIn": 229,
+  "ridgePieces": 5,
+  "ridgeVentRolls": 10,
+  "lowerClosures": 28,
+  "dripPieces": 9,
+  "rakePieces": 11,
+  "valleyPieces": 0,
+  "endwallPieces": 0,
+  "transitionPieces": 9,
+  "screwBags": 10,
+  "underRolls": 3,
+  "upperClosures": 0,
+  "foamRolls": 0,
+  "materials": 4144.77,
+  "tax": 227.96,
+  "total": 4372.74
+ }
+}

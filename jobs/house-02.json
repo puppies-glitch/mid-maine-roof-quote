@@ -1,0 +1,40 @@
+{
+ "name": "Ranch 28x48, 4/12, 12 in overhang, picked up",
+ "source": "check/independent.py (from-scratch Python, 2026-11-27)",
+ "tolerancePct": 0.5,
+ "answers": {
+  "shape": "gable",
+  "length": 48,
+  "width": 28,
+  "pitch": 4,
+  "overhangIn": 12,
+  "pipes": 2,
+  "miles": 0
+ },
+ "expected": {
+  "area": 1581.1,
+  "ridge": 50.0,
+  "eave": 100.0,
+  "rake": 63.25,
+  "valley": 0,
+  "hip": 0,
+  "panels": 36,
+  "panelsLF": 570.0,
+  "longestPanelIn": 190,
+  "ridgePieces": 5,
+  "ridgeVentRolls": 10,
+  "lowerClosures": 34,
+  "dripPieces": 10,
+  "rakePieces": 7,
+  "valleyPieces": 0,
+  "endwallPieces": 0,
+  "transitionPieces": 0,
+  "screwBags": 7,
+  "underRolls": 2,
+  "upperClosures": 0,
+  "foamRolls": 0,
+  "materials": 2927.3,
+  "tax": 161.0,
+  "total": 3088.3
+ }
+}
